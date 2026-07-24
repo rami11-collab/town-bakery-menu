@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173b2d">
+  <title>فرن الضيعة | المنيو</title>
+  <meta name="description" content="منيو فرن الضيعة في حاصبيا — مناقيش، تنور، بيتزا، ميني، راب، مطبّق ومشروبات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-lines" aria-hidden="true"></div>
+    <button class="header-cart" id="headerCart" type="button">السلة <span id="headerCount">0</span></button>
+    <div class="hero-card">
+      <img class="hero-logo" src="assets/logo.png" alt="شعار فرن الضيعة">
+      <div class="hero-place">حاصبيا — مقابل الصليب الأحمر</div>
+      <div class="hero-actions">
+        <a class="hero-button primary" href="#menu">المنيو</a>
+        <a class="hero-button secondary" href="#about">عنّا</a>
+      </div>
+    </div>
+    <div class="hero-bottom">مخبوزات طازجة يومياً منذ 2007</div>
+  </header>
+
+  <main>
+    <section class="whish-note" aria-label="طرق الدفع">
+      <strong>Pay with Whish now!</strong>
+      <span>الدفع نقداً أو عبر Whish</span>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-title">
+        <p>فرن الضيعة</p>
+        <h1>المنيو</h1>
+      </div>
+
+      <div class="category-bar-wrap">
+        <div class="category-bar" id="categories" role="tablist" aria-label="أقسام المنيو"></div>
+      </div>
+
+      <div class="category-heading" id="categoryHeading"></div>
+      <div class="menu-list" id="menuList"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <p class="about-label">عن فرن الضيعة</p>
+        <h2>طعم من حاصبيا منذ 2007</h2>
+        <p>منذ عام 2007، يقدّم فرن الضيعة المناقيش والتنّور والبيتزا والمخبوزات الطازجة، المحضّرة عند الطلب بمكوّنات مختارة وطعم لبناني أصيل.</p>
+        <div class="contact-lines">
+          <a href="tel:+96181981824">81 981 824</a>
+          <a href="tel:+96181961705">81 961 705</a>
+          <span>حاصبيا — مقابل الصليب الأحمر</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="floating-cart" id="floatingCart" type="button" aria-label="فتح السلة">
+    <span>عرض الطلب</span>
+    <b id="floatingCount">0</b>
+    <strong id="floatingTotal">$0.00</strong>
+  </button>
+
+  <div class="overlay" id="overlay"></div>
+
+  <section class="bottom-sheet" id="productSheet" aria-hidden="true" aria-label="اختيار الصنف">
+    <button class="sheet-close" type="button" data-close>إغلاق</button>
+    <div id="productContent"></div>
+  </section>
+
+  <section class="bottom-sheet cart-sheet" id="cartSheet" aria-hidden="true" aria-label="السلة">
+    <button class="sheet-close" type="button" data-close>إغلاق</button>
+    <header class="sheet-header">
+      <h2>طلبك</h2>
+      <p>راجع الأصناف وأرسل الطلب عبر WhatsApp</p>
+    </header>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total"><span>المجموع</span><strong id="cartTotal">$0.00</strong></div>
+    <form class="order-form" id="orderForm">
+      <label>الاسم<input id="customerName" required autocomplete="name" placeholder="اكتب اسمك"></label>
+      <fieldset>
+        <legend>طريقة الاستلام</legend>
+        <label><input type="radio" name="method" value="استلام من الفرن" checked> استلام من الفرن</label>
+        <label><input type="radio" name="method" value="توصيل"> توصيل</label>
+      </fieldset>
+      <label class="hidden" id="locationField">الموقع<input id="location" placeholder="المنطقة أو العنوان"></label>
+      <label>ملاحظات<textarea id="notes" rows="3" placeholder="أي ملاحظة على الطلب"></textarea></label>
+      <div class="checkout-whish"><strong>Pay with Whish now!</strong><span>يمكنك الدفع عبر Whish أو نقداً.</span></div>
+      <button class="whatsapp-button" type="submit">إرسال الطلب عبر WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <img src="assets/logo.png" alt="فرن الضيعة">
+    <p>حاصبيا — مقابل الصليب الأحمر</p>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
